@@ -4,8 +4,8 @@
 - **[[Collections|Collections]]**  
 - **[[Documents|Documents]]**  
 - **[[Attachments|Attachments]]**  
-- **[[Stored|Stored Procedures]]**  
-- **[[User|User Defined Functions]]**  
+- **[[Stored Procedures|Stored Procedures]]**  
+- **[[User Defined Functions|User Defined Functions]]**  
 - **[[Triggers|Triggers]]**  
 - **[[Users|Users]]**  
 - **[[Permissions|Permissions]]**  
